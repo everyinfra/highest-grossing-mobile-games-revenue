@@ -1,0 +1,38 @@
+{
+  "repo": "highest-grossing-mobile-games-revenue",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "highest_grossing_mobile_games.parquet",
+      "rows": 106,
+      "bytes": 4925,
+      "columns": [
+        {
+          "column": "Rank",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Publisher",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Global_Sales",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 106
+    }
+  ]
+}
