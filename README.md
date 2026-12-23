@@ -63,7 +63,7 @@ sample = pd.read_csv("data/sample_1k.csv")
 
 ## Need Live / Today's Fresh Data?
 
-This repository ships historical cleaned snapshots in Parquet for free. Track live mobile app rankings, revenue proxies, and store reviews across 121 platforms.
+This repository ships historical cleaned snapshots in Parquet for free. Track live mobile app rankings, revenue proxies, and store reviews across 156 platforms (1,595 APIs).
 
 ```bash
 export EVERYINFRA_API_KEY="your_key"   # Free starter tier: https://everyinfra.com/?ref=g3-gh-mgrev-a&utm_source=github&utm_medium=dataset&utm_campaign=highest-grossing-mobile-games-revenue
